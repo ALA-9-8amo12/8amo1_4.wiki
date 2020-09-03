@@ -2,6 +2,7 @@
 
 ## Marciano
 **Wat heb je sinds de vorige stand-up gedaan?**
+
 De projectwijzer gelezen en uitleg gekregen over het project zelf, interview vragen maken en ook een groepsversie ervan maken.
 
 **Wat ga je vandaag doen?**
