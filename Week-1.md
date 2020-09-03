@@ -26,9 +26,10 @@ Ik kan niet veel doen aangezien we de vragen aan de klant nog niet hebben gestel
 
 nee niet echt
 
-## Naam
+## Tim
 **Wat heb je sinds de vorige stand-up gedaan?**
-
+Mijn vragenlijst afgemaakt en een sjabloon gemaakt.
 **Wat ga je vandaag doen?**
-
+mijn documenten de juiste naam geven en ze in github zetten
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+nee ik verwacht geen problemen.
