@@ -16,9 +16,15 @@ vandaag niet, maar ik kan wel bij problemen goed terecht.
 ## Naam
 **Wat heb je sinds de vorige stand-up gedaan?**
 
+Voornamelijk project wijzer gelezen en gekeken wat ik allemaal kon doen, hier viel onder de vragen lijst en het sjabloon maken. dit is gelukt.
+
 **Wat ga je vandaag doen?**
 
+Ik kan niet veel doen aangezien we de vragen aan de klant nog niet hebben gesteld waardoor we nog niet aan de behoefte analyse beginnen
+
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+
+nee niet echt
 
 ## Naam
 **Wat heb je sinds de vorige stand-up gedaan?**
