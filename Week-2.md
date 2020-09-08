@@ -8,11 +8,11 @@ Ik ga taken toevoegen in de takenlijst en de behoefteanalyse af maken.
 nee ik verwacht geen obstakels.
 
 # Marciano
-**Wat heb je sinds de vorige stand-up gedaan? **
+**Wat heb je sinds de vorige stand-up gedaan?**
 
 interview gehad en aan de hand daarvan een deel van de behoefte analyse gemaakt met de aantekeningen.
 
-**Wat ga je vandaag doen? **
+**Wat ga je vandaag doen?**
 
 helpen met taken toevoegen en verder aan de behoefteanalyse.
 
