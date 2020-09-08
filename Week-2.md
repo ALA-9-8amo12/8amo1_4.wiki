@@ -1,11 +1,11 @@
 # Dinsdag
-# Naam
+# Tim
 **Wat heb je sinds de vorige stand-up gedaan? **
-
+Ik heb mijn vragenlijst afgemaakt en een begin gemaakt aan mijn behoefteanalyse. 
 **Wat ga je vandaag doen? **
-
+Ik ga taken toevoegen in de takenlijst en de behoefteanalyse af maken.
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
-
+nee ik verwacht geen obstakels.
 
 # Naam
 **Wat heb je sinds de vorige stand-up gedaan? **
