@@ -15,12 +15,18 @@
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
 
 
-# Naam
+# Stef Zethof
 **Wat heb je sinds de vorige stand-up gedaan? **
+
+We hebben gister het interview gehad en ik heb nog een beetje kunnen doen alvast aan mijn eigen behoefte analyse.
 
 **Wat ga je vandaag doen? **
 
+ik ga mijn eigen behoefte analyse af maken en kijken of ik met de andere de groeps versie kunnen maken
+
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+
+ik verwacht persoonlijk geen problemen, ik hoop wel snel aan de groeps versie te beginnen
 
 
 # Donderdag
