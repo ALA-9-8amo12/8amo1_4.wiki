@@ -49,13 +49,13 @@ De groepsversie van de behoefteanalyse maken en daarna verder met de plan van aa
 
 Nee.
 
-# Naam
+# Tim
 **Wat heb je sinds de vorige stand-up gedaan? **
-
+Ik heb de behoefteanalyse afgemaakt en heb de taken toegevoegd bij de takenlijst.
 **Wat ga je vandaag doen? **
-
+Ik ga vandaag de behoefteanalyse afmaken en beginnen met het plan van aanpak.
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
-
+nee die verwacht ik niet.
 
 # Naam
 **Wat heb je sinds de vorige stand-up gedaan? **
