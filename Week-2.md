@@ -57,9 +57,10 @@ Ik ga vandaag de behoefteanalyse afmaken en beginnen met het plan van aanpak.
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
 nee die verwacht ik niet.
 
-# Naam
+# Stef
 **Wat heb je sinds de vorige stand-up gedaan? **
-
+Ik heb de behoefte analyse af gemaakt
 **Wat ga je vandaag doen? **
-
+ik ga vandaag het plan van aanpak maken en kijken of ik de groeps versie van de behoefte analyse kan maken
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+ik verwacht geen problemen
