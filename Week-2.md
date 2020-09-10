@@ -36,13 +36,16 @@ ik verwacht persoonlijk geen problemen, ik hoop wel snel aan de groeps versie te
 
 
 # Donderdag
-# Naam
+# Marciano
 **Wat heb je sinds de vorige stand-up gedaan? **
 
+Ik was de behoefte analyse gaan afmaken.
 **Wat ga je vandaag doen? **
 
+De groepsversie van de behoefteanalyse maken en daarna verder met de plan van aanpak
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
 
+Nee.
 
 # Naam
 **Wat heb je sinds de vorige stand-up gedaan? **
