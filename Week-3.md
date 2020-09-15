@@ -1,11 +1,17 @@
 # Dinsdag
 
 # Naam
-**Wat heb je sinds de vorige stand-up gedaan? **
+**Wat heb je sinds de vorige stand-up gedaan?**
 
-**Wat ga je vandaag doen? **
+De groepsversie van de behoefteanalyse gemaakt en verder gegaan met de plan van aanpak.
+
+**Wat ga je vandaag doen?**
+
+Verder met de groepsversie van de plan van aanpak
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+
+Nee
 
 # Naam
 **Wat heb je sinds de vorige stand-up gedaan? **
