@@ -13,13 +13,13 @@ Verder met de groepsversie van de plan van aanpak
 
 Nee
 
-# Naam
+# Tim
 **Wat heb je sinds de vorige stand-up gedaan? **
-
+Het plan van aanpak afgemaakt.
 **Wat ga je vandaag doen? **
-
+De groepsversie van plan van aanpak maken.
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
-
+nee ik verwacht geen obstakels 
 # Stef
 **Wat heb je sinds de vorige stand-up gedaan? **
 
