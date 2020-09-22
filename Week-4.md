@@ -14,12 +14,18 @@ Nee ik verwacht geen obstakels.
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
 
-# Naam
+# Stef
 **Wat heb je sinds de vorige stand-up gedaan? **
+
+Ik heb het plan van aanpak afgemaakt 
 
 **Wat ga je vandaag doen? **
 
+ik ga verder met het functioneel ontwerp
+
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+
+ik verwacht geen opstakels
 
 # Donderdag
 
