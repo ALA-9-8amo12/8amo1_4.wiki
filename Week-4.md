@@ -36,13 +36,12 @@ ik verwacht geen opstakels
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
 
-# Naam
+# Tim
 **Wat heb je sinds de vorige stand-up gedaan? **
-
 **Wat ga je vandaag doen? **
-
+Functioneel ontwerp groepsversie afmaken en aan het TO beginnen.
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
-
+Nee ik verwacht geen problemen
 # Naam
 **Wat heb je sinds de vorige stand-up gedaan? **
 
