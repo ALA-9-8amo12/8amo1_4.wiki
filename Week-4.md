@@ -10,6 +10,7 @@ Nee ik verwacht geen obstakels.
 
 # Marciano
 **Wat heb je sinds de vorige stand-up gedaan?**
+
 Verder gegaan met de plan van aanpak groepsversie
 
 **Wat ga je vandaag doen?**
@@ -35,12 +36,18 @@ ik verwacht geen opstakels
 
 # Donderdag
 
-# Naam
-**Wat heb je sinds de vorige stand-up gedaan? **
+# Marciano
+**Wat heb je sinds de vorige stand-up gedaan?**
+
+bezig geweest met de plan van aanpak.
 
 **Wat ga je vandaag doen? **
 
+verder met de plan van aanpak.
+
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+
+nee
 
 # Tim
 **Wat heb je sinds de vorige stand-up gedaan? **
