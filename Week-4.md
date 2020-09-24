@@ -7,12 +7,18 @@ Het functioneel ontwerp gemaakt.
 Vandaag gaan we de groepsversie van functioneel ontwerp maken.
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
 Nee ik verwacht geen obstakels.
-# Naam
-**Wat heb je sinds de vorige stand-up gedaan? **
 
-**Wat ga je vandaag doen? **
+# Marciano
+**Wat heb je sinds de vorige stand-up gedaan?**
+Verder gegaan met de plan van aanpak groepsversie
+
+**Wat ga je vandaag doen?**
+
+Beginnen met de functioneel ontwerp.
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+
+nee 
 
 # Stef
 **Wat heb je sinds de vorige stand-up gedaan? **
