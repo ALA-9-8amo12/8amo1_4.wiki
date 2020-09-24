@@ -55,9 +55,16 @@ nee
 Functioneel ontwerp groepsversie afmaken en aan het TO beginnen.
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
 Nee ik verwacht geen problemen
-# Naam
+
+# Stef
 **Wat heb je sinds de vorige stand-up gedaan? **
+
+ik heb het plan van aanpak nagekeken en verbeterd en ben begonnen in het functioneel ontwerp.
 
 **Wat ga je vandaag doen? **
 
+verder met het functioneel ontwerp
+
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+
+ik verwacht geen problemen
