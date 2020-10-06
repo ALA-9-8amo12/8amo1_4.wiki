@@ -12,13 +12,13 @@ Verder met het afmaken van het TO
 
 Er zaten kleine problemen met het maken van de ERD vond ik zelf lastig dus hulp ga ik vragen
 
-# Naam
+# Tim
 **Wat heb je sinds de vorige stand-up gedaan? **
-
+gewerkt aan het TO
 **Wat ga je vandaag doen? **
-
+Verder met het TO
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
-
+nee ik verwacht geen problemen
 # Stef
 **Wat heb je sinds de vorige stand-up gedaan? **
 
