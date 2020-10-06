@@ -1,11 +1,16 @@
 # Dinsdag
 
-# Naam
-**Wat heb je sinds de vorige stand-up gedaan? **
+# Marciano
+**Wat heb je sinds de vorige stand-up gedaan?**
+
+Bezig geweest met het maken van het TO
 
 **Wat ga je vandaag doen? **
 
+Verder met het afmaken van het TO
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+
+Er zaten kleine problemen met het maken van de ERD vond ik zelf lastig dus hulp ga ik vragen
 
 # Naam
 **Wat heb je sinds de vorige stand-up gedaan? **
