@@ -14,11 +14,15 @@ Technisch Ontwerp gemaakt.
 De groeps-versie van Technisch Ontwerp maken.
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
 nee ik verwacht geen obstakels
-# Naam
+# Stef
 **Wat heb je sinds de vorige stand-up gedaan? **
+
+Ik ben bezig geweest met het technisch ontwerp
 
 **Wat ga je vandaag doen? **
 
+verder aan het technisch ontwerp werken
+
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
 
-
+nee ik verwacht geen problemen
