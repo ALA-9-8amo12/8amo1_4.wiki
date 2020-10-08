@@ -34,12 +34,16 @@ nee ik verwacht geen problemen
 
 # Donderdag
 
-# Naam
-**Wat heb je sinds de vorige stand-up gedaan? **
+# Marciano
+**Wat heb je sinds de vorige stand-up gedaan?**
+Bezig geweest met de FO
 
-**Wat ga je vandaag doen? **
+**Wat ga je vandaag doen?**
+Fo afronden en eventueel de groepsversie afmaken als de team klaar is
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+
+Ja met de het afronden van de erd best lastig en de groepsversie nog maken.
 
 # Naam
 **Wat heb je sinds de vorige stand-up gedaan? **
