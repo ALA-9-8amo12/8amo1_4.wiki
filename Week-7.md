@@ -14,12 +14,18 @@ Ik verwacht geen problemen.
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
 
-# Naam
+# Stef
 **Wat heb je sinds de vorige stand-up gedaan? **
+
+ik ben verder gegaan met het TO
 
 **Wat ga je vandaag doen? **
 
+ik ga beginnen aan de ontwikkelomgeving
+
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+
+nee die verwacht ik niet
 
 # Donderdag
 
