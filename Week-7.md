@@ -29,13 +29,13 @@ nee die verwacht ik niet
 
 # Donderdag
 
-# Naam
+# Tim
 **Wat heb je sinds de vorige stand-up gedaan? **
-
+begonnen aan de ontwikkel omgeving
 **Wat ga je vandaag doen? **
-
+alle opdrachten af maken
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
-
+nee
 # Naam
 **Wat heb je sinds de vorige stand-up gedaan? **
 
