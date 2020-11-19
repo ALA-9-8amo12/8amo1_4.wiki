@@ -13,13 +13,18 @@ Nee
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
 
-## Naam
+## stef
 **Wat heb je sinds de vorige stand-up gedaan?**
+
+dit is de eerst standup we hebben nog niets gedaan
 
 **Wat ga je vandaag doen?**
 
+ik ga kijken welke versie we gaan gebruiker en daarvoor een tutorial splash screen opzoeken
+
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
 
+nee
 
 # Donderdag
 ## Naam
@@ -36,9 +41,15 @@ Nee
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
 
-## Naam
+## stef
 **Wat heb je sinds de vorige stand-up gedaan?**
+
+dit is de eerst standup we hebben nog niets gedaan
 
 **Wat ga je vandaag doen?**
 
+ik ga kijken welke versie we gaan gebruiker en daarvoor een tutorial splash screen opzoeken
+
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+
+nee
