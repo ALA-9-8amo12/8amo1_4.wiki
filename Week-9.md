@@ -27,13 +27,13 @@ het splash screen afmaken
 ik verwacht geen problemen
 
 # Dinsdag
-## Naam
+##Marciano
 **Wat heb je sinds de vorige stand-up gedaan?**
-
+Begonnen met de splash screen en github opgezet
 **Wat ga je vandaag doen?**
-
+Splash screen afgemaakt nu verder aan de menu
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
-
+Niet echt.
 ## Naam
 **Wat heb je sinds de vorige stand-up gedaan?**
 
