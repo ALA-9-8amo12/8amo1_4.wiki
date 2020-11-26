@@ -48,12 +48,15 @@ Niet echt.
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
 
-## Naam
+## Stef
 **Wat heb je sinds de vorige stand-up gedaan?**
+voornamelijk infromatie opdoen voor het splashscreen en het menu
 
 **Wat ga je vandaag doen?**
+een begin maken aan het menu
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+ik verwacht wel problemen maar ik denk dat ik ze zelf kan oplossen
 
 
 # Donderdag
@@ -71,11 +74,14 @@ Niet echt.
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
 
-## Naam
+## Stef
 **Wat heb je sinds de vorige stand-up gedaan?**
+voornamelijk infromatie opdoen voor het splashscreen en het menu
 
 **Wat ga je vandaag doen?**
+een begin maken aan het menu
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+ik verwacht wel problemen maar ik denk dat ik ze zelf kan oplossen
 
 
