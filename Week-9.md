@@ -67,12 +67,15 @@ ik verwacht wel problemen maar ik denk dat ik ze zelf kan oplossen
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
 
-## Naam
+## Marciano
 **Wat heb je sinds de vorige stand-up gedaan?**
+Splash screen afgemaakt en andere klasgenoot geholpen met het menu
 
 **Wat ga je vandaag doen?**
+Verder alvast kijken hoe de firebase in elkaar zit en een begin eraan maken.
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+Verwacht wel obstakels maar genoeg tijd om het op te lossen.
 
 ## Stef
 **Wat heb je sinds de vorige stand-up gedaan?**
