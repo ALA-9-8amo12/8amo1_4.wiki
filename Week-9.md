@@ -6,13 +6,13 @@
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
 
-## Naam
+## Tim
 **Wat heb je sinds de vorige stand-up gedaan?**
-
+gewerkt aan het start scherm.
 **Wat ga je vandaag doen?**
-
+verbinding maken met firebase
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
-
+misschien met firebase
 ## Stef
 **Wat heb je sinds de vorige stand-up gedaan?**
 
@@ -41,13 +41,13 @@ Splash screen afgemaakt nu verder aan de menu
 
 Niet echt.
 
-## Naam
+## Tim
 **Wat heb je sinds de vorige stand-up gedaan?**
-
+verder gewerkt aan het verbinding maken met firebase.
 **Wat ga je vandaag doen?**
-
+hopelijk firebase hebben verbonden met android studio.
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
-
+nee
 ## Stef
 **Wat heb je sinds de vorige stand-up gedaan?**
 voornamelijk infromatie opdoen voor het splashscreen en het menu
