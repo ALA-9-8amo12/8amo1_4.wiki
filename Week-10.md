@@ -28,12 +28,18 @@ Verwacht wel obstakels maar ik hoop dat de firebase af is zodat die gekoppeld ka
 
 
 # Dinsdag
-## Naam
+## Marciano
 **Wat heb je sinds de vorige stand-up gedaan?**
+
+Bezig geweest met de categorie pagina
 
 **Wat ga je vandaag doen?**
 
+Verder eraan werken.
+
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+
+Best lastig inderdaad maar ik zou het af moeten hebben.
 
 ## Naam
 **Wat heb je sinds de vorige stand-up gedaan?**
